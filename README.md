@@ -1,6 +1,6 @@
-# Quran Audio Player
+# Quran Audio
 
-Quran Audio Player adalah aplikasi mobile berbasis Flutter yang memanfaatkan Quran Cloud API untuk menampilkan daftar surah dan memutar audio tilawah Al-Quran dengan pengalaman penggunaan seperti aplikasi music player.
+Quran Audio adalah aplikasi mobile berbasis Flutter yang memanfaatkan Quran Cloud API untuk menampilkan daftar surah dan memutar audio tilawah Al-Quran dengan pengalaman penggunaan seperti aplikasi music player.
 
 ## Features
 
@@ -107,7 +107,7 @@ flutter test
 ## Installation
 
 Clone repository:
-git clone <repository_url>
+git clone (https://github.com/khairalsatria/quran-audio.git)
 
 
 Masuk ke folder project:
